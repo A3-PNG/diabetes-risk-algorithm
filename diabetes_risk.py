@@ -7,9 +7,10 @@ for i in range(n):
 
 average = total / n
 
-if average < 100:
+if average < 95:
     print("Low Risk")
 elif average < 126:
     print("Medium Risk")
 else:
     print("High Risk")
+
